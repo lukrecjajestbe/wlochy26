@@ -1,0 +1,77 @@
+@font-face {
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/josefin-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Josefin Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/josefin-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:400 19px/1.4 "Josefin Sans","Century Gothic",sans-serif;color:#3b1230;background:#fff1cf}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:44px 24px}
+header{position:relative;height:640px;overflow:hidden;background:#f7b594}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+header .wrap{position:relative;padding-top:56px}
+h1{font-size:clamp(46px,8vw,104px);line-height:.95;max-width:760px}
+header p{margin-top:20px;font-size:24px;max-width:460px}
+.day{background:var(--bg);color:var(--ink)}
+.day .wrap{display:grid;grid-template-columns:190px minmax(0,1fr) 300px;gap:32px 48px;align-items:center}
+.date{font-size:22px;align-self:start}
+.date b{display:block;font-size:120px;line-height:.9}
+.day h2{font-size:44px;line-height:1.05;margin-bottom:14px}
+.day svg{width:100%;height:220px}
+.day li{display:grid;grid-template-columns:108px minmax(0,1fr) auto;gap:4px 16px;padding:9px 0;align-items:start}
+time{font-weight:600}
+li strong,li span{display:block}
+em{font-style:normal;font-weight:600;font-size:16px;line-height:1;background:#ffd21f;color:#3b1230;padding:8px 12px 5px;border-radius:99px}
+.night{margin-top:12px;font-weight:600}
+.info h2{font-size:38px;line-height:1.1;margin:44px 0 16px}
+.info h2:first-child{margin-top:8px}
+.info h3{font-size:24px;margin-bottom:6px}
+.todo,.cols{display:grid;gap:24px 56px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.todo strong{font-size:24px}
+.hotels li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #d9b98c}
+.score{font-size:26px;color:#b04523}
+.hotels a{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px 0;border-radius:99px;background:#3b1230;color:#fff6e6;text-decoration:none;font-weight:600;font-size:17px}
+.note{margin-top:14px;font-size:17px;max-width:68ch}
+table{width:100%;max-width:640px;border-collapse:collapse}
+th,td{padding:11px 0 8px;border-top:1px solid #d9b98c;text-align:left;font-weight:400}
+td{text-align:right;font-weight:600;white-space:nowrap}
+tfoot th,tfoot td{border-top:3px solid #3b1230;font-size:24px;font-weight:700}
+nav{display:none}
+@media(max-width:1000px){.day .wrap{grid-template-columns:150px minmax(0,1fr)}.day svg{display:none}}
+@media(max-width:700px){
+body{font-size:18px;padding-bottom:84px}
+header{height:460px}
+header .wrap{padding-top:32px}
+header p{font-size:20px}
+.day .wrap{grid-template-columns:minmax(0,1fr);gap:18px;padding:28px 20px}
+.day svg{display:block;height:170px;width:auto;max-width:100%;justify-self:center;order:3}
+.date{display:flex;align-items:baseline;gap:12px}
+.date b{font-size:84px}
+.day h2{font-size:42px}
+.day li{grid-template-columns:minmax(0,1fr) auto;padding:10px 0}
+time{grid-column:1/-1}
+.info .wrap{padding:28px 20px}
+.hotels li{grid-template-columns:44px minmax(0,1fr)}
+.hotels a{grid-column:2;justify-self:start}
+nav{display:flex;gap:6px;position:fixed;inset:auto 0 0;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:#fff6e6;border-top:1px solid #d9b98c}
+nav a{flex:1;display:grid;place-items:center;height:52px;padding-top:4px;border-radius:14px;text-decoration:none;font-weight:600;font-size:19px}
+nav a:first-child{flex:1.5}
+nav a[aria-current]{background:var(--bg,#3b1230);color:var(--ink,#fff6e6)}
+.js [data-view]{display:none}
+.js [data-view].on{display:block}
+.js .day.on{min-height:calc(100vh - 84px)}
+}

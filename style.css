@@ -46,10 +46,6 @@ em{font-style:normal;font-weight:600;font-size:16px;line-height:1;background:#ff
 .score{font-size:26px;color:#b04523}
 .hotels a{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px 0;border-radius:99px;background:#3b1230;color:#fff6e6;text-decoration:none;font-weight:600;font-size:17px}
 .note{margin-top:14px;font-size:17px;max-width:68ch}
-table{width:100%;max-width:640px;border-collapse:collapse}
-th,td{padding:11px 0 8px;border-top:1px solid #d9b98c;text-align:left;font-weight:400}
-td{text-align:right;font-weight:600;white-space:nowrap}
-tfoot th,tfoot td{border-top:3px solid #3b1230;font-size:24px;font-weight:700}
 nav{display:none}
 @media(max-width:1000px){.day .wrap{grid-template-columns:150px minmax(0,1fr)}.day svg{display:none}}
 @media(max-width:700px){

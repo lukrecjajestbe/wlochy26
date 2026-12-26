@@ -1,6 +1,6 @@
 # Włochy na koniec roku
 
-Plan wyjazdu: Bolonia, Werona, Florencja. Statyczna strona bez kroku budowania.
+Plan wyjazdu: Bolonia, Florencja. Statyczna strona bez kroku budowania.
 
 - `index.html`: treść planu
 - `style.css`: wygląd, poniżej 700 px widok jednego dnia

@@ -1,5 +1,5 @@
 const CACHE = "wlochy26";
-const FILES = ["./", "style.css", "app.js", "icon.svg", "fonts/josefin-latin.woff2", "fonts/josefin-latin-ext.woff2"];
+const FILES = ["./", "style.css", "app.js", "icon.svg", "mapa-27.jpg", "fonts/josefin-latin.woff2", "fonts/josefin-latin-ext.woff2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
